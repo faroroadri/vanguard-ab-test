@@ -18,16 +18,20 @@ Fuente: [Ironhack – files_for_project](https://github.com/data-bootcamp-v4/les
   - 02_eda_customer_data.ipynb – limpieza de demografía y grupos.
   - 03_data_integration.ipynb – cruce por client_id → vanguard_integrated.csv.
   - 04_kpis.ipynb – completion rate y embudo Control vs Test.
+  - 05_hypothesis_testing.ipynb – hipótesis principal (chi-cuadrado y z-test) y umbral del 5 %.
+  - 06 y 07 (en curso, Adriana) – error rate, tiempo por paso, demografía, hipótesis adicional, duración y sesgos.
 - src/functions.py: funciones reutilizables.
 - docs/: documentación de cada fase.
 - requirements.txt: librerías necesarias (`pip install -r requirements.txt`).
 
 ## Progreso
-- [x] EDA y limpieza de los datos de navegación – [ver detalle](docs/limpieza_web_data.md)
-- [x] EDA y limpieza de los datos demográficos y del experimento
-- [x] Cruce con grupos Control/Test
-- [ ] KPIs: completion rate y embudo (hecho), tiempo por paso y error rate (pendiente)
-- [ ] Pruebas de hipótesis
+- [x] EDA y limpieza de los datos de navegación (Ilaria) – [ver detalle](docs/limpieza_web_data.md)
+- [x] EDA y limpieza de los datos demográficos y del experimento (Adriana)
+- [x] Integración de datasets → vanguard_integrated.csv (Adriana)
+- [x] KPIs: completion rate y embudo (Ilaria)
+- [ ] KPIs: error rate, tiempo por paso y demografía (Adriana, en curso)
+- [x] Hipótesis principal: diferencia significativa (p < 0,001), umbral del 5 % no demostrado (Ilaria)
+- [ ] Hipótesis adicional, duración y sesgos (Adriana, en curso)
 - [ ] Dashboard en Tableau
 - [ ] Presentación
 
