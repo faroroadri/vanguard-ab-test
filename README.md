@@ -12,15 +12,21 @@ Fuente: [Ironhack – files_for_project](https://github.com/data-bootcamp-v4/les
 
 ## Estructura del repositorio
 - data/raw/: datos originales (sin modificar).
-- data/processed/: datos limpios.
-- notebooks/: análisis en Jupyter.
+- data/processed/: datos limpios (web_data_clean, clients_clean, vanguard_integrated).
+- notebooks/: análisis en Jupyter, a ejecutar en orden:
+  - 01_eda_web_data.ipynb – limpieza de la navegación web.
+  - 02_eda_customer_data.ipynb – limpieza de demografía y grupos.
+  - 03_data_integration.ipynb – cruce por client_id → vanguard_integrated.csv.
+  - 04_kpis.ipynb – completion rate y embudo Control vs Test.
+- src/functions.py: funciones reutilizables.
 - docs/: documentación de cada fase.
+- requirements.txt: librerías necesarias (`pip install -r requirements.txt`).
 
 ## Progreso
 - [x] EDA y limpieza de los datos de navegación – [ver detalle](docs/limpieza_web_data.md)
-- [ ] EDA y limpieza de los datos demográficos y del experimento
-- [ ] Cruce con grupos Control/Test
-- [ ] KPIs: completion rate, tiempo por paso, error rate
+- [x] EDA y limpieza de los datos demográficos y del experimento
+- [x] Cruce con grupos Control/Test
+- [ ] KPIs: completion rate y embudo (hecho), tiempo por paso y error rate (pendiente)
 - [ ] Pruebas de hipótesis
 - [ ] Dashboard en Tableau
 - [ ] Presentación
@@ -30,5 +36,5 @@ Fuente: [Ironhack – files_for_project](https://github.com/data-bootcamp-v4/les
 - Adriana
 
 ## Enlaces
-- Trello: (pendiente)
+- Trello: [Vanguard A/B Test](https://trello.com/b/4biAfb5m/vanguard-a-b-test)
 - Presentación: (pendiente)
