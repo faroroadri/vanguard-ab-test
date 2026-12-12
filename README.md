@@ -19,21 +19,23 @@ Fuente: [Ironhack – files_for_project](https://github.com/data-bootcamp-v4/les
   - 03_data_integration.ipynb – cruce por client_id → vanguard_integrated.csv.
   - 04_kpis.ipynb – completion rate y embudo Control vs Test.
   - 05_hypothesis_testing.ipynb – hipótesis principal (chi-cuadrado y z-test) y umbral del 5 %.
-  - 06 y 07 (en curso, Adriana) – error rate, tiempo por paso, demografía, hipótesis adicional, duración y sesgos.
+  - 06_error_rate_time_demographics.ipynb – error rate, tiempo por paso, demografía e hipótesis adicional (Adriana).
 - src/functions.py: funciones reutilizables.
 - docs/: documentación de cada fase.
 - requirements.txt: librerías necesarias (`pip install -r requirements.txt`).
+
+Los notebooks están en inglés; el README y la presentación, en español.
 
 ## Progreso
 - [x] EDA y limpieza de los datos de navegación (Ilaria) – [ver detalle](docs/limpieza_web_data.md)
 - [x] EDA y limpieza de los datos demográficos y del experimento (Adriana)
 - [x] Integración de datasets → vanguard_integrated.csv (Adriana)
 - [x] KPIs: completion rate y embudo (Ilaria)
-- [ ] KPIs: error rate, tiempo por paso y demografía (Adriana, en curso)
+- [x] KPIs: error rate, tiempo por paso y demografía (Adriana)
 - [x] Hipótesis principal: diferencia significativa (p < 0,001), umbral del 5 % no demostrado (Ilaria)
-- [ ] Hipótesis adicional, duración y sesgos (Adriana, en curso)
-- [ ] Dashboard en Tableau
-- [ ] Presentación
+- [ ] Hipótesis adicional, duración y sesgos (Adriana: hipótesis adicional y sesgos en el 06; falta la duración)
+- [x] Dashboard en Looker Studio (Data Studio), en lugar de Tableau con la aprobación del profesor
+- [ ] Presentación (15 dic)
 
 ## Equipo
 - Ilaria
@@ -41,4 +43,5 @@ Fuente: [Ironhack – files_for_project](https://github.com/data-bootcamp-v4/les
 
 ## Enlaces
 - Trello: [Vanguard A/B Test](https://trello.com/b/4biAfb5m/vanguard-a-b-test)
+- Dashboard (Looker Studio / Data Studio): [Vanguard Dashboard](https://datastudio.google.com/reporting/172dd4c0-7c6c-4831-b34a-bab14054b9de)
 - Presentación: (pendiente)
