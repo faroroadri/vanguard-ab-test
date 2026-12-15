@@ -57,7 +57,7 @@ Herramientas: Python, Pandas, Matplotlib, Seaborn, SciPy, Looker Studio (Data St
 - [x] KPIs: completion rate y embudo (Ilaria)
 - [x] KPIs: error rate, tiempo por paso y demografía (Adriana)
 - [x] Hipótesis principal: diferencia significativa (p < 0,001), umbral del 5 % no demostrado (Ilaria)
-- [ ] Hipótesis adicional, duración y sesgos (Adriana: hipótesis adicional y sesgos en el 06; falta la duración)
+- [x] Hipótesis adicional, duración del experimento y sesgos (Adriana, en el 06)
 - [x] Dashboard en Looker Studio (Data Studio), en lugar de Tableau con la aprobación del profesor
 - [x] Presentación final
 
