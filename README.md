@@ -27,6 +27,8 @@ Fuente: [Ironhack – files_for_project](https://github.com/data-bootcamp-v4/les
   - 05_hypothesis_testing.ipynb – hipótesis principal (chi-cuadrado y z-test) y umbral del 5 %.
   - 06_error_rate_time_demographics.ipynb – error rate, tiempo por paso, demografía e hipótesis adicional (Adriana).
 - src/functions.py: funciones reutilizables.
+- dashboard/: dashboard en Looker Studio (Data Studio): Vanguard_Dashboard.pdf (exportación del dashboard) y data/ (CSV usados como fuente: clients, funnel_summary y step_conversion).
+- presentation/: presentación final (Vanguard_AB_Test.pptx).
 - docs/: documentación de cada fase.
 - requirements.txt: librerías necesarias (`pip install -r requirements.txt`).
 
@@ -57,7 +59,7 @@ Herramientas: Python, Pandas, Matplotlib, Seaborn, SciPy, Looker Studio (Data St
 - [x] Hipótesis principal: diferencia significativa (p < 0,001), umbral del 5 % no demostrado (Ilaria)
 - [ ] Hipótesis adicional, duración y sesgos (Adriana: hipótesis adicional y sesgos en el 06; falta la duración)
 - [x] Dashboard en Looker Studio (Data Studio), en lugar de Tableau con la aprobación del profesor
-- [x] Presentación (borrador final)
+- [x] Presentación final
 
 ## Equipo
 - Ilaria Iannitelli
@@ -66,4 +68,6 @@ Herramientas: Python, Pandas, Matplotlib, Seaborn, SciPy, Looker Studio (Data St
 ## Enlaces
 - Trello: [Vanguard A/B Test](https://trello.com/b/4biAfb5m/vanguard-a-b-test)
 - Dashboard (Looker Studio / Data Studio): [Vanguard Dashboard](https://datastudio.google.com/reporting/172dd4c0-7c6c-4831-b34a-bab14054b9de)
-- Presentación online: (pendiente)
+- Presentación online (Google Slides): [Vanguard A/B Test](https://docs.google.com/presentation/d/1dILpNhtc8uRxH6DYrgx7tVpdrEC5KO88/edit?usp=sharing)
+- Presentación (archivo): [presentation/Vanguard_AB_Test.pptx](presentation/Vanguard_AB_Test.pptx)
+- Dashboard (PDF): [dashboard/Vanguard_Dashboard.pdf](dashboard/Vanguard_Dashboard.pdf)
