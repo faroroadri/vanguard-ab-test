@@ -79,6 +79,6 @@ Presentación final: [presentation/Vanguard_AB_Test_porcentaje.pptx](presentatio
 ## Enlaces
 - Trello: [Vanguard A/B Test](https://trello.com/b/4biAfb5m/vanguard-a-b-test)
 - Dashboard (Looker Studio / Data Studio): [Vanguard Dashboard](https://datastudio.google.com/reporting/172dd4c0-7c6c-4831-b34a-bab14054b9de)
-- Presentación online (Google Slides): [Vanguard A/B Test](https://docs.google.com/presentation/d/1dILpNhtc8uRxH6DYrgx7tVpdrEC5KO88/edit?usp=sharing)
+- Presentación online (Google Slides): [Vanguard A/B Test](https://docs.google.com/presentation/d/1o5w5Wrg51bUTDAPH5Ui9WucNu3wDHMIo/edit?usp=sharing)
 - Presentación (archivo): [presentation/Vanguard_AB_Test_porcentaje.pptx](presentation/Vanguard_AB_Test_porcentaje.pptx)
 - Dashboard (PDF): [dashboard/Vanguard_Dashboard.pdf](dashboard/Vanguard_Dashboard.pdf)
