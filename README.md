@@ -28,7 +28,7 @@ Fuente: [Ironhack – files_for_project](https://github.com/data-bootcamp-v4/les
   - 06_error_rate_time_demographics.ipynb – error rate, tiempo por paso, demografía e hipótesis adicional (Adriana).
 - src/functions.py: funciones reutilizables.
 - dashboard/: dashboard en Looker Studio (Data Studio): Vanguard_Dashboard.pdf (exportación del dashboard) y data/ (CSV usados como fuente: clients, funnel_summary y step_conversion).
-- presentation/: presentación final (Vanguard_AB_Test.pptx).
+- presentation/: presentación final en PowerPoint (Vanguard_AB_Test_porcentaje.pptx, 17 diapositivas).
 - docs/: documentación de cada fase.
 - requirements.txt: librerías necesarias (`pip install -r requirements.txt`).
 
@@ -39,16 +39,27 @@ Los notebooks están en inglés; el README y la presentación, en español.
 2. Unir (03): juntar las 3 tablas por client_id.
 3. Medir (04, 06): completion rate, embudo, conversión paso a paso, retrocesos, tiempo por paso y perfil de los clientes.
 4. Demostrar (05, 06): pruebas de hipótesis (chi-cuadrado, z-test de dos proporciones, Mann-Whitney) y umbral del 5 %.
-5. Contar: dashboard en Looker Studio (Data Studio) y presentación.
+
+Los resultados se comunican en el dashboard de Looker Studio (Data Studio) y en la presentación.
 
 Herramientas: Python, Pandas, Matplotlib, Seaborn, SciPy, Looker Studio (Data Studio), GitHub y Trello.
 
 ## Resultados principales
-- Completion rate: 65,6 % en Control y 69,3 % en Test (+3,7 puntos; IC 95 %: +2,9 a +4,5). Diferencia significativa (p < 0,001).
+- Completion rate: 65,6 % en Control y 69,3 % en Test, es decir, de 66 a 69 de cada 100 clientes. Test mejora un **+5,7 %** respecto a Control (IC 95 %: 4,4 % a 6,9 %). La diferencia es significativa (p < 0,001).
 - La mayor mejora está al inicio (start → step_1: 91,0 % frente a 86,1 %). step_2 es el único paso en el que Test convierte peor (91,7 % frente a 92,5 %).
-- Umbral del 5 %: no se demuestra ni en puntos porcentuales (p = 0,999) ni en términos relativos (p = 0,150).
+- Umbral del 5 %: la mejora observada (5,7 %) lo supera, pero no se puede demostrar estadísticamente, porque el intervalo de confianza baja hasta el 4,4 % (p = 0,150).
 - Retrocesos: 6,95 % de los registros en Control y 9,29 % en Test, sobre todo al inicio.
 - Conclusión: el nuevo diseño funciona mejor, pero no podemos demostrar que mejore lo suficiente como para que sea rentable. Recomendamos implantarlo por fases y revisar el paso 2.
+
+## Presentación
+Presentación final: [presentation/Vanguard_AB_Test_porcentaje.pptx](presentation/Vanguard_AB_Test_porcentaje.pptx) (17 diapositivas). Hilo de la historia:
+1. El problema y la pregunta (diapositivas 1-3): ¿con el diseño nuevo termina el proceso más gente?
+2. La respuesta corta (4): el nuevo diseño mejora la conversión un 5,7 %, pero aún no sabemos si compensa su coste.
+3. Cómo lo hicimos (5-6): metodología en 4 pasos (limpiar, unir, medir, demostrar) y los datos.
+4. Qué descubrimos (7-10): más clientes terminan, la mejora está al arrancar, el paso 2 es la excepción, retrocesos, tiempos y perfil.
+5. Lo demostramos (11-13): pruebas de hipótesis, umbral del 5 % e hipótesis adicional.
+6. Dashboard (14): cómo se construyó en Looker Studio (Data Studio).
+7. Conclusiones (15-17): por qué no fue concluyente, recomendaciones desde marketing y cierre.
 
 ## Progreso
 - [x] EDA y limpieza de los datos de navegación (Ilaria) – [ver detalle](docs/limpieza_web_data.md)
@@ -69,5 +80,5 @@ Herramientas: Python, Pandas, Matplotlib, Seaborn, SciPy, Looker Studio (Data St
 - Trello: [Vanguard A/B Test](https://trello.com/b/4biAfb5m/vanguard-a-b-test)
 - Dashboard (Looker Studio / Data Studio): [Vanguard Dashboard](https://datastudio.google.com/reporting/172dd4c0-7c6c-4831-b34a-bab14054b9de)
 - Presentación online (Google Slides): [Vanguard A/B Test](https://docs.google.com/presentation/d/1dILpNhtc8uRxH6DYrgx7tVpdrEC5KO88/edit?usp=sharing)
-- Presentación (archivo): [presentation/Vanguard_AB_Test.pptx](presentation/Vanguard_AB_Test.pptx)
+- Presentación (archivo): [presentation/Vanguard_AB_Test_porcentaje.pptx](presentation/Vanguard_AB_Test_porcentaje.pptx)
 - Dashboard (PDF): [dashboard/Vanguard_Dashboard.pdf](dashboard/Vanguard_Dashboard.pdf)
